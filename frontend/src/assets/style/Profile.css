@@ -1,0 +1,119 @@
+/* PROFILE PAGE */
+
+.profile-container {
+  min-height: 100vh;
+  background: #0f0f14;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.profile-card {
+  width: 450px;
+  background: #111217;
+  border-radius: 20px;
+  padding: 40px;
+  color: white;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.profile-title {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+/* Avatar */
+.avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7b5cff, #a26bff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Profile info */
+.profile-info p {
+  margin: 12px 0;
+  font-size: 15px;
+  color: #ccc;
+}
+
+.profile-info span {
+  color: #a26bff;
+  font-weight: bold;
+}
+
+/* Inputs */
+.profile-form input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #444;
+  padding: 12px 5px;
+  margin-bottom: 20px;
+  color: white;
+  font-size: 14px;
+}
+
+.profile-form input:focus {
+  outline: none;
+  border-bottom: 1px solid #9c6bff;
+}
+
+/* Buttons */
+.profile-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-primary {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #a56dff, #7c5cff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effects */
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(156, 107, 255, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .profile-card {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .profile-buttons {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,165 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#0f0f14;
+}
+
+.container{
+width:1100px;
+height:650px;
+display:flex;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 20px 50px rgba(0,0,0,0.5);
+}
+
+/* LEFT LOGIN */
+
+.login-section{
+width:45%;
+background:#111217;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-box{
+width:70%;
+color:white;
+}
+
+.login-box h2{
+font-size:32px;
+margin-bottom:10px;
+}
+
+.login-box p{
+font-size:14px;
+color:#aaa;
+margin-bottom:30px;
+}
+
+.login-box input{
+width:100%;
+background:transparent;
+border:none;
+border-bottom:1px solid #444;
+padding:12px 5px;
+margin-bottom:20px;
+color:white;
+}
+
+.login-box input:focus{
+outline:none;
+border-bottom:1px solid #9c6bff;
+}
+
+.forgot{
+font-size:12px;
+color:#999;
+cursor:pointer;
+display:block;
+margin-bottom:25px;
+}
+
+.login-btn{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background:linear-gradient(90deg,#a56dff,#7c5cff);
+color:white;
+font-weight:bold;
+cursor:pointer;
+margin-bottom:30px;
+}
+
+.signup{
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:12px;
+color:#888;
+}
+
+.signup button{
+background:#222;
+border:none;
+padding:8px 15px;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* RIGHT SIDE */
+
+.welcome-section{
+width:55%;
+background:linear-gradient(135deg,#7b5cff,#a26bff);
+position:relative;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+.welcome-text{
+position:absolute;
+top:80px;
+left:60px;
+}
+
+.welcome-text h1{
+font-size:40px;
+line-height:1.2;
+}
+
+.welcome-text p{
+margin-top:10px;
+opacity:0.8;
+}
+
+.photo{
+width:450px;
+margin-top:100px;
+}
+/* Тень при наведении на кнопки */
+.login-btn:hover,
+.signup button:hover {
+    box-shadow: 0 8px 20px rgba(156, 107, 255, 0.4); /* лёгкий фиолетовый оттенок */
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+/* Плавный переход для обычного состояния кнопок */
+.login-btn,
+.signup button {
+    transition: all 0.3s ease;
+}
+@media (max-width: 1100px) {
+  .container {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  .login-section, .welcome-section {
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .photo {
+    width: 80%;
+    margin-top: 50px;
+  }
+}
