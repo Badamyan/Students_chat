@@ -45,7 +45,6 @@ function Register() {
         }
       );
 
-      // const data = await res.json();
 
       const text = await res.text();
       console.log(text);
@@ -53,7 +52,7 @@ function Register() {
 
       if (data.success) {
         alert("Registration successful!");
-        navigate("/login"); // redirect to login page
+        navigate("/login"); 
       } else {
         alert(data.message);
       }

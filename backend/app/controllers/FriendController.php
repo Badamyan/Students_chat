@@ -8,7 +8,7 @@ class FriendController {
         $this->friendModel = new Friend();
     }
 
-    // 📌 Ստանալ ընկերների ցուցակը
+    // Ստանալ ընկերների ցուցակը
     public function getFriends() {
         $userId = $_GET['user_id'] ?? null;
 
@@ -21,7 +21,7 @@ class FriendController {
         echo json_encode(["success" => true, "friends" => $friends]);
     }
 
-    // 📌 Ստանալ բոլոր օգտատերերին (բացի արդեն ընկերներից)
+    // Ստանալ բոլոր օգտատերերին (բացի արդեն ընկերներից)
     public function getUsers() {
         $userId = $_GET['user_id'] ?? null;
 
@@ -34,7 +34,7 @@ class FriendController {
         echo json_encode(["success" => true, "users" => $users]);
     }
 
-    // 📌 Ընկեր ավելացնել
+    // Ընկեր ավելացնել
     public function addFriend() {
         $data = json_decode(file_get_contents("php://input"), true);
 
@@ -50,7 +50,7 @@ class FriendController {
         echo json_encode(["success" => $result]);
     }
 
-    // 📌 Ընկեր հեռացնել
+    // Ընկեր հեռացնել
     public function removeFriend() {
         $data = json_decode(file_get_contents("php://input"), true);
 

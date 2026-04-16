@@ -5,21 +5,20 @@ class User
 
     public function __construct()
     {
-        // Կցում ենք DB connection
         require_once __DIR__ . "/../../config/Database.php";
         $this->conn = Database::getConnection();
     }
 
     public function register($fullName, $email, $username, $password)
     {
-        // Ստուգում, արդյոք username կամ email արդեն կա
+
         $stmt = $this->conn->prepare("SELECT id FROM students WHERE username = ? OR email = ?");
         $stmt->execute([$username, $email]);
         if ($stmt->rowCount() > 0) {
             return false; // արդեն կա
         }
 
-        // Ստուգում ենք՝ սա առաջին օգտատե՞րն է
+
         $countStmt = $this->conn->query("SELECT COUNT(*) as total FROM students");
         $count = $countStmt->fetch(PDO::FETCH_ASSOC)['total'];
 

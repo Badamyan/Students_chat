@@ -38,7 +38,7 @@ function Login() {
       const data = await res.json();
 
       if (data.success) {
-        // 💾 save user to localStorage
+        // save user to localStorage
         localStorage.setItem("user", JSON.stringify(data.user));
 
         // navigate to chat page

@@ -122,7 +122,7 @@ function Chat() {
           </div>
         </div>
 
-        {/* 🔥 NEW: FRIEND REQUESTS */}
+        {/*  NEW: FRIEND REQUESTS */}
         <div className="requests-box">
           <h4>Friend Requests</h4>
 
@@ -136,7 +136,7 @@ function Chat() {
           ))}
         </div>
 
-        {/* 🔥 NEW: USERS LIST */}
+        {/* NEW: USERS LIST */}
         <div className="users-box">
           <h4>Users</h4>
 
@@ -148,7 +148,7 @@ function Chat() {
           ))}
         </div>
 
-        {/* 👇 EXISTING FRIENDS (keep last) */}
+        {/* EXISTING FRIENDS (keep last) */}
         <div className="friends-list">
           {(Array.isArray(friends) ? friends : []).map((f) => (
             <div
